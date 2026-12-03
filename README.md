@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Divsargun Kaur 👋
 
-<!--
-**divsargun1803/divsargun1803** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Undergraduate | NIT Jalandhar | Class of 2029
 
-Here are some ideas to get you started:
+🤖 Exploring Artificial Intelligence, Machine Learning, NLP and Data Science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Interests
+
+- Applied Machine Learning
+- Natural Language Processing
+- Generative AI
+- Data Analytics and Visualization
+- AI for Industrial Applications
+
+### Selected Projects
+
+- Transformer-Based Sentiment Analysis
+- Customer Churn Prediction
+- Campus Bazaar Pro
+
+### Technologies
+
+Python | SQL | PyTorch | scikit-learn | Pandas | NumPy | Hugging Face | Power BI | Flask
+
+### Beyond Technology
+
+Published Author | Women AutHER Award Recipient | International Physics Competition AIR 2 | Aspire Leaders Program Selectee | McKinsey Forward Program Selectee
+
+### Opportunities
+
+Currently seeking paid AI/ML, Data Science and Analytics internships for Summer 2027.
+
+📫 Email: divsargun3@gmail.com
+
+🔗 LinkedIn: https://www.linkedin.com/in/divsargun-kaur-b4434a325/
